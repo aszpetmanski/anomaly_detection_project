@@ -28,6 +28,7 @@ df = pd.DataFrame({
     'sound_volume': sound_volume
 })
 
+print(f"Creating dataset...\n")
 # Display first few rows
 print(df.head(10))
 
