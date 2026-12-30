@@ -14,6 +14,7 @@ if 'anomaly' in df.columns:
 features = list(df.columns)
 X = df[features]
 
+print(f"Training the model...\n")
 # Create and train Isolation Forest
 model = IsolationForest(
     n_estimators=100,
